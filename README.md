@@ -1,10 +1,6 @@
 # Hi 👋, I'm Pradip Nalwaya
 
-### Dorlink.me 🚀—a platform that turns simple social bios into smart AI assistants 🤖 that work 24/7. 
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ipradipnalwaya&label=Profile views&color=0e75b6&style=flat" alt="ipradipnalwaya" /> </p>
-
-<p align="left"> <a href="https://twitter.com/pradip_nalwaya" target="blank"><img src="https://img.shields.io/twitter/follow/pradip_nalwaya?logo=twitter&style=for-the-badge" alt="pradip_nalwaya" /></a> </p>
+### Founder of Dorlink.me 🚀—a platform that turns simple social bios into smart AI assistants 🤖 that work 24/7. 
 
 - 🔭 I'm currently working on **Actively working on AI/ML projects on Google Cloud Platform (GCP), focusing on scalable model development, cloud-native pipelines, and production-ready machine learning solutions.**
 
@@ -21,9 +17,9 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/ipradipnalwaya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="ipradipnalwaya" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://in.linkedin.com/in/pradipnalwaya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://in.linkedin.com/in/pradipnalwaya" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/nalwayapradip" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/nalwayapradip" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/pradipnalwaya/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/pradipnalwaya/" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/pradipnalwaya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pradipnalwaya" height="30" width="40" /></a>
+<a href="https://fb.com/nalwayapradip" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="nalwayapradip" height="30" width="40" /></a>
+<a href="https://instagram.com/pradipnalwaya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="pradipnalwaya" height="30" width="40" /></a>
 <a href="https://twitter.com/pradip_nalwaya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="pradip_nalwaya" height="30" width="40" /></a>
 </p>
 
